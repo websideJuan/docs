@@ -1,0 +1,23 @@
+#banner__js {
+  background-image: url('../src/assets/banner-js.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+}
+
+#banner__js::after  {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(61, 141, 185, 0.731);
+  z-index: 1;
+}
+
+#banner__js .container {
+  position: relative;
+  z-index: 2;
+}

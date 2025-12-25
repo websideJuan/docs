@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documentacion deestructura JS</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./src/main.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark">
+      <div class="container">
+        <span class="navbar-brand mb-0 h1">
+          Mini Framework Mental – JS Vanilla
+        </span>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bg-light py-5" id="banner__js">
+      <div class="container">
+        <h1 class="fw-bold">Mini Framework Mental</h1>
+        <p class="lead">
+          Un modelo mental para construir SPAs en JavaScript Vanilla de forma
+          clara, escalable y mantenible.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+      <!-- Objetivo -->
+      <section class="mb-5">
+        <h2>🎯 Objetivo</h2>
+        <p>
+          Este mini framework define una forma clara de separar
+          responsabilidades al construir aplicaciones JavaScript sin frameworks.
+        </p>
+      </section>
+
+      <!-- Principio -->
+      <section class="mb-5">
+        <h2>🧠 Principio Fundamental</h2>
+        <div class="alert alert-primary">
+          Separar qué datos tengo, qué hago con ellos y cómo se muestran.
+        </div>
+        <pre class="bg-light p-3 rounded">
+State → Services → Selectors → Views → Controller
+      </pre
+        >
+      </section>
+
+      <!-- Capas -->
+      <section class="mb-5">
+        <h2>🧩 Capas del Mini Framework</h2>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5>1️⃣ State</h5>
+                <p>Fuente única de verdad. Solo datos.</p>
+                <ul>
+                  <li>Sin lógica</li>
+                  <li>Sin DOM</li>
+                  <li>Sin storage</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5>2️⃣ Services</h5>
+                <p>Reglas de negocio y persistencia.</p>
+                <ul>
+                  <li>Acceso a datos</li>
+                  <li>Validaciones</li>
+                  <li>Sin HTML</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5>3️⃣ Selectors</h5>
+                <p>Preparan datos para la vista.</p>
+                <ul>
+                  <li>Transformación</li>
+                  <li>Datos derivados</li>
+                  <li>Sin DOM</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5>4️⃣ Views</h5>
+                <p>Representación visual.</p>
+                <ul>
+                  <li>HTML y DOM</li>
+                  <li>Sin decisiones</li>
+                  <li>Sin lógica</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-12">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5>5️⃣ Controller</h5>
+                <p>Orquesta todo el flujo.</p>
+                <ul>
+                  <li>Maneja eventos</li>
+                  <li>Decide vistas</li>
+                  <li>Actualiza estado</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Estructura -->
+      <section class="mb-5">
+        <h2>📂 Estructura de Carpetas</h2>
+        <pre class="bg-light p-3 rounded">
+src/
+ ├─ state/
+ ├─ services/
+ ├─ selectors/
+ ├─ views/
+ ├─ controllers/
+ └─ app.js
+      </pre
+        >
+      </section>
+
+      <!-- Flujo -->
+      <section class="mb-5">
+        <h2>🔁 Flujo de Ejecución</h2>
+        <ol class="list-group list-group-numbered">
+          <li class="list-group-item">Controller inicia la app</li>
+          <li class="list-group-item">Services obtienen datos</li>
+          <li class="list-group-item">State se actualiza</li>
+          <li class="list-group-item">Selectors preparan datos</li>
+          <li class="list-group-item">Views renderizan</li>
+        </ol>
+      </section>
+
+      <!-- Reglas -->
+      <section class="mb-5">
+        <h2>🚦 Reglas de Oro</h2>
+        <ul class="list-group">
+          <li class="list-group-item">❌ No HTML en Controllers</li>
+          <li class="list-group-item">❌ No lógica en Views</li>
+          <li class="list-group-item">❌ No DOM en Services</li>
+          <li class="list-group-item">❌ No lógica en State</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-3">
+      <div class="container text-center">
+        <small>
+          Mini Framework Mental – JavaScript Vanilla · Documentación viva
+        </small>
+      </div>
+    </footer>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+</html>
